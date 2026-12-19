@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:55:16.143807+00:00",
+  "updated": "2026-12-19T20:53:05.706329+00:00",
   "cities": {
     "yugorsk": {
       "temp": -20,
@@ -7,22 +7,22 @@
       "is_day": 0
     },
     "ekb": {
-      "temp": -8,
+      "temp": -7,
       "code": 71,
       "is_day": 0
     },
     "nolinsk": {
-      "temp": -10,
-      "code": 2,
+      "temp": -9,
+      "code": 3,
       "is_day": 0
     },
     "nnov": {
-      "temp": -5,
+      "temp": -6,
       "code": 2,
       "is_day": 0
     },
     "msk": {
-      "temp": -1,
+      "temp": 0,
       "code": 3,
       "is_day": 0
     }
