@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-19T23:43:23.602652+00:00",
+  "updated": "2026-12-20T02:25:31.633410+00:00",
   "cities": {
     "yugorsk": {
-      "temp": -21,
+      "temp": -23,
       "code": 0,
       "is_day": 0
     },
     "ekb": {
-      "temp": -10,
-      "code": 71,
+      "temp": -14,
+      "code": 2,
       "is_day": 0
     },
     "nolinsk": {
-      "temp": -10,
-      "code": 2,
+      "temp": -12,
+      "code": 1,
       "is_day": 0
     },
     "nnov": {
-      "temp": -6,
-      "code": 2,
+      "temp": -7,
+      "code": 3,
       "is_day": 0
     },
     "msk": {
